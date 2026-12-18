@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  CityPedal: vocabulário XML da rede de bicicletas partilhadas.
+
+  Ideia geral: há UM documento (rede.xml) com esta estrutura:
+
+    rede
+     └─ freguesia (exatamente 4)
+         └─ estacao (1 ou 2 por freguesia)
+             ├─ alugueresAtivos     (alugueres ainda por devolver)
+             └─ alugueresTerminados (alugueres já devolvidos)
+
+  Porquê separar ativos de terminados? Porque o XML Schema 1.0 não deixa
+  escrever "único, mas só nos alugueres que estão ativos". Ao pôr os ativos
+  numa pasta própria, basta um xs:unique nessa pasta para garantir
+  "1 aluguer ativo por utilizador" em toda a rede.
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <!-- ===================== TIPOS SIMPLES (as regras dos campos) ===================== -->
+
+  <!-- Código da estação: 2 letras maiúsculas + 4 números (ex.: BP0101) -->
+  <xs:simpleType name="CodigoEstacao">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[A-Z]{2}[0-9]{4}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Cartão de cidadão: 8 dígitos + 1 dígito de controlo + 2 letras + 1 dígito -->
+  <xs:simpleType name="CartaoCidadao">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[0-9]{8}[0-9][A-Z]{2}[0-9]"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- NIF: 9 dígitos -->
+  <xs:simpleType name="Nif">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[0-9]{9}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Telefone: 9 dígitos, com indicativo +351 opcional -->
+  <xs:simpleType name="Telefone">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="(\+351)?[0-9]{9}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Email: algo@algo.algo (validação simples) -->
+  <xs:simpleType name="Email">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[^@\s]+@[^@\s]+\.[^@\s]+"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Texto que não pode vir vazio -->
+  <xs:simpleType name="TextoNaoVazio">
+    <xs:restriction base="xs:string">
+      <xs:minLength value="1"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Tipo de bicicleta: só estes dois valores são aceites -->
+  <xs:simpleType name="TipoBicicleta">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="convencional"/>
+      <xs:enumeration value="eletrica"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Estado de conservação da bicicleta -->
+  <xs:simpleType name="EstadoConservacao">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="novo"/>
+      <xs:enumeration value="bom"/>
+      <xs:enumeration value="razoavel"/>
+      <xs:enumeration value="mau"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Ano de fabrico: número entre 2000 e 2100 -->
+  <xs:simpleType name="AnoFabrico">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="2000"/>
+      <xs:maxInclusive value="2100"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- ===================== TIPOS COMPLEXOS (as estruturas) ===================== -->
+
+  <xs:complexType name="UtilizadorType">
+    <xs:sequence>
+      <xs:element name="cartaoCidadao" type="CartaoCidadao"/>
+      <xs:element name="nome"          type="TextoNaoVazio"/>
+      <xs:element name="morada"        type="TextoNaoVazio"/>
+      <xs:element name="nif"           type="Nif"/>
+      <xs:element name="email"         type="Email"/>
+      <xs:element name="telefone"      type="Telefone"/>
+      <xs:element name="dataNascimento" type="xs:date"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="BicicletaType">
+    <xs:sequence>
+      <xs:element name="numeroSerie"        type="TextoNaoVazio"/>
+      <xs:element name="marca"              type="TextoNaoVazio"/>
+      <xs:element name="modelo"             type="TextoNaoVazio"/>
+      <xs:element name="tipo"               type="TipoBicicleta"/>
+      <xs:element name="anoFabrico"         type="AnoFabrico"/>
+      <xs:element name="estadoConservacao"  type="EstadoConservacao"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Aluguer ativo: ainda não foi devolvido -->
+  <xs:complexType name="AluguerType">
+    <xs:sequence>
+      <xs:element name="utilizador"                  type="UtilizadorType"/>
+      <xs:element name="dataHoraLevantamento"        type="xs:dateTime"/>
+      <xs:element name="dataHoraDevolucaoPrevista"   type="xs:dateTime"/>
+      <xs:element name="bicicleta"                   type="BicicletaType"/>
+    </xs:sequence>
+    <xs:attribute name="numero" type="xs:positiveInteger" use="required"/>
+  </xs:complexType>
+
+  <!-- Aluguer terminado: igual ao ativo, mais a data em que foi mesmo devolvido
+       (xs:extension acrescenta o elemento no fim da sequência do tipo base) -->
+  <xs:complexType name="AluguerTerminadoType">
+    <xs:complexContent>
+      <xs:extension base="AluguerType">
+        <xs:sequence>
+          <xs:element name="dataHoraDevolucaoEfetiva" type="xs:dateTime"/>
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="EstacaoType">
+    <xs:sequence>
+      <xs:element name="nome"       type="TextoNaoVazio"/>
+      <xs:element name="capacidade" type="xs:positiveInteger"/>
+      <xs:element name="alugueresAtivos">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="aluguer" type="AluguerType" minOccurs="0" maxOccurs="unbounded"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="alugueresTerminados">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="aluguer" type="AluguerTerminadoType" minOccurs="0" maxOccurs="unbounded"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+    <xs:attribute name="codigo" type="CodigoEstacao" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="FreguesiaType">
+    <xs:sequence>
+      <!-- no máximo 2 estações por freguesia -->
+      <xs:element name="estacao" type="EstacaoType" minOccurs="1" maxOccurs="2"/>
+    </xs:sequence>
+    <xs:attribute name="nome" type="TextoNaoVazio" use="required"/>
+  </xs:complexType>
+
+  <!-- ===================== ELEMENTO RAIZ + RESTRIÇÕES DE UNICIDADE ===================== -->
+
+  <xs:element name="rede">
+    <xs:complexType>
+      <xs:sequence>
+        <!-- exatamente 4 freguesias -->
+        <xs:element name="freguesia" type="FreguesiaType" minOccurs="4" maxOccurs="4"/>
+      </xs:sequence>
+    </xs:complexType>
+
+    <!-- RESTRIÇÃO PEDIDA NO ENUNCIADO: 1 aluguer ativo por utilizador.
+         O selector aponta para os utilizadores dos alugueres ATIVOS (de todas as
+         estações) e o campo é o cartão de cidadão: não pode repetir. -->
+    <xs:unique name="umAluguerAtivoPorUtilizador">
+      <xs:selector xpath="freguesia/estacao/alugueresAtivos/aluguer/utilizador"/>
+      <xs:field xpath="cartaoCidadao"/>
+    </xs:unique>
+
+    <!-- Extra: a mesma bicicleta não pode estar em 2 alugueres ativos -->
+    <xs:unique name="umaBicicletaPorAluguerAtivo">
+      <xs:selector xpath="freguesia/estacao/alugueresAtivos/aluguer/bicicleta"/>
+      <xs:field xpath="numeroSerie"/>
+    </xs:unique>
+
+    <!-- Número do aluguer único em toda a rede (ativos e terminados; o "|" junta os dois caminhos) -->
+    <xs:unique name="numeroAluguerUnico">
+      <xs:selector xpath="freguesia/estacao/alugueresAtivos/aluguer | freguesia/estacao/alugueresTerminados/aluguer"/>
+      <xs:field xpath="@numero"/>
+    </xs:unique>
+
+    <!-- Código de estação único -->
+    <xs:unique name="codigoEstacaoUnico">
+      <xs:selector xpath="freguesia/estacao"/>
+      <xs:field xpath="@codigo"/>
+    </xs:unique>
+
+    <!-- Nome de freguesia único -->
+    <xs:unique name="nomeFreguesiaUnico">
+      <xs:selector xpath="freguesia"/>
+      <xs:field xpath="@nome"/>
+    </xs:unique>
+  </xs:element>
+
+</xs:schema>

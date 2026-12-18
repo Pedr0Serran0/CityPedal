@@ -1,0 +1,961 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rede>
+  <freguesia nome="Centro">
+    <estacao codigo="BP0101">
+      <nome>Praça Central</nome>
+      <capacidade>12</capacidade>
+      <alugueresAtivos>
+        <aluguer numero="101">
+          <utilizador>
+            <cartaoCidadao>140000011ZZ1</cartaoCidadao>
+            <nome>Ana Ferreira</nome>
+            <morada>Rua das Flores 12, 4000-001</morada>
+            <nif>200000011</nif>
+            <email>ana.ferreira@exemplo.pt</email>
+            <telefone>910000001</telefone>
+            <dataNascimento>1999-03-14</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-12-16T08:30:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-12-16T10:30:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0001</numeroSerie>
+            <marca>Orbea</marca>
+            <modelo>Urban 10</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+        </aluguer>
+        <aluguer numero="102">
+          <utilizador>
+            <cartaoCidadao>140000022ZY2</cartaoCidadao>
+            <nome>Bruno Costa</nome>
+            <morada>Avenida da Liberdade 45, 4000-002</morada>
+            <nif>200000022</nif>
+            <email>bruno.costa@exemplo.pt</email>
+            <telefone>910000002</telefone>
+            <dataNascimento>1995-07-02</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-12-16T09:00:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-12-16T11:00:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0002</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Escape E</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+        </aluguer>
+      </alugueresAtivos>
+      <alugueresTerminados>
+        <aluguer numero="3">
+          <utilizador>
+            <cartaoCidadao>140000055ZV5</cartaoCidadao>
+            <nome>Eva Santos</nome>
+            <morada>Rua da Ribeira 27, 4000-005</morada>
+            <nif>200000055</nif>
+            <email>eva.santos@exemplo.pt</email>
+            <telefone>910000005</telefone>
+            <dataNascimento>1992-09-09</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-06-17T15:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-06-17T16:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0002</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Escape E</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-06-17T17:03:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="10">
+          <utilizador>
+            <cartaoCidadao>140000044ZW4</cartaoCidadao>
+            <nome>Diogo Pereira</nome>
+            <morada>Travessa da Praia 3, 4000-004</morada>
+            <nif>200000044</nif>
+            <email>diogo.pereira@exemplo.pt</email>
+            <telefone>910000004</telefone>
+            <dataNascimento>1988-01-30</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-07-23T18:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-07-23T21:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0002</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Escape E</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-07-23T22:05:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="23">
+          <utilizador>
+            <cartaoCidadao>140000066ZU6</cartaoCidadao>
+            <nome>Filipe Rocha</nome>
+            <morada>Praça Central 1, 4000-006</morada>
+            <nif>200000066</nif>
+            <email>filipe.rocha@exemplo.pt</email>
+            <telefone>910000006</telefone>
+            <dataNascimento>1979-05-18</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-09-14T08:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-09-14T09:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0006</numeroSerie>
+            <marca>Trek</marca>
+            <modelo>Verve+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-09-14T09:40:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="27">
+          <utilizador>
+            <cartaoCidadao>140000055ZV5</cartaoCidadao>
+            <nome>Eva Santos</nome>
+            <morada>Rua da Ribeira 27, 4000-005</morada>
+            <nif>200000055</nif>
+            <email>eva.santos@exemplo.pt</email>
+            <telefone>910000005</telefone>
+            <dataNascimento>1992-09-09</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-10-05T09:00:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-10-05T11:00:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0003</numeroSerie>
+            <marca>Trek</marca>
+            <modelo>FX 2</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-10-05T10:40:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="31">
+          <utilizador>
+            <cartaoCidadao>140000066ZU6</cartaoCidadao>
+            <nome>Filipe Rocha</nome>
+            <morada>Praça Central 1, 4000-006</morada>
+            <nif>200000066</nif>
+            <email>filipe.rocha@exemplo.pt</email>
+            <telefone>910000006</telefone>
+            <dataNascimento>1979-05-18</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-11-12T14:00:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-11-12T16:00:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0004</numeroSerie>
+            <marca>Orbea</marca>
+            <modelo>Vibe E</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-11-12T16:25:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+      </alugueresTerminados>
+    </estacao>
+    <estacao codigo="BP0102">
+      <nome>Estação de Comboios</nome>
+      <capacidade>16</capacidade>
+      <alugueresAtivos>
+        <aluguer numero="103">
+          <utilizador>
+            <cartaoCidadao>140000033ZX3</cartaoCidadao>
+            <nome>Carla Mendes</nome>
+            <morada>Rua do Monte 8, 4000-003</morada>
+            <nif>200000033</nif>
+            <email>carla.mendes@exemplo.pt</email>
+            <telefone>910000003</telefone>
+            <dataNascimento>2001-11-23</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-12-16T07:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-12-16T09:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0005</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Roam 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+        </aluguer>
+      </alugueresAtivos>
+      <alugueresTerminados>
+        <aluguer numero="9">
+          <utilizador>
+            <cartaoCidadao>140000033ZX3</cartaoCidadao>
+            <nome>Carla Mendes</nome>
+            <morada>Rua do Monte 8, 4000-003</morada>
+            <nif>200000033</nif>
+            <email>carla.mendes@exemplo.pt</email>
+            <telefone>910000003</telefone>
+            <dataNascimento>2001-11-23</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-07-21T16:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-07-21T17:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0001</numeroSerie>
+            <marca>Orbea</marca>
+            <modelo>Urban 10</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-07-21T17:50:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="13">
+          <utilizador>
+            <cartaoCidadao>140000088ZS8</cartaoCidadao>
+            <nome>Hugo Almeida</nome>
+            <morada>Alameda do Parque 5, 4000-008</morada>
+            <nif>200000088</nif>
+            <email>hugo.almeida@exemplo.pt</email>
+            <telefone>910000008</telefone>
+            <dataNascimento>1985-06-27</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-08-07T16:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-08-07T19:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0008</numeroSerie>
+            <marca>Orbea</marca>
+            <modelo>Urban 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-08-07T19:55:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="28">
+          <utilizador>
+            <cartaoCidadao>140000077ZT7</cartaoCidadao>
+            <nome>Graça Lopes</nome>
+            <morada>Rua do Mercado 60, 4000-007</morada>
+            <nif>200000077</nif>
+            <email>graca.lopes@exemplo.pt</email>
+            <telefone>910000007</telefone>
+            <dataNascimento>2003-12-01</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-10-20T08:00:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-10-20T09:30:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0006</numeroSerie>
+            <marca>Trek</marca>
+            <modelo>Verve+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-10-20T09:20:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+      </alugueresTerminados>
+    </estacao>
+  </freguesia>
+  <freguesia nome="Ribeira">
+    <estacao codigo="BP0201">
+      <nome>Cais da Ribeira</nome>
+      <capacidade>10</capacidade>
+      <alugueresAtivos>
+        <aluguer numero="104">
+          <utilizador>
+            <cartaoCidadao>140000044ZW4</cartaoCidadao>
+            <nome>Diogo Pereira</nome>
+            <morada>Travessa da Praia 3, 4000-004</morada>
+            <nif>200000044</nif>
+            <email>diogo.pereira@exemplo.pt</email>
+            <telefone>910000004</telefone>
+            <dataNascimento>1988-01-30</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-12-16T10:15:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-12-16T12:15:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0006</numeroSerie>
+            <marca>Trek</marca>
+            <modelo>Verve+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+        </aluguer>
+      </alugueresAtivos>
+      <alugueresTerminados>
+        <aluguer numero="4">
+          <utilizador>
+            <cartaoCidadao>140000077ZT7</cartaoCidadao>
+            <nome>Graça Lopes</nome>
+            <morada>Rua do Mercado 60, 4000-007</morada>
+            <nif>200000077</nif>
+            <email>graca.lopes@exemplo.pt</email>
+            <telefone>910000007</telefone>
+            <dataNascimento>2003-12-01</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-06-21T13:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-06-21T15:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0005</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Roam 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-06-21T15:52:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="6">
+          <utilizador>
+            <cartaoCidadao>140000066ZU6</cartaoCidadao>
+            <nome>Filipe Rocha</nome>
+            <morada>Praça Central 1, 4000-006</morada>
+            <nif>200000066</nif>
+            <email>filipe.rocha@exemplo.pt</email>
+            <telefone>910000006</telefone>
+            <dataNascimento>1979-05-18</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-07-05T15:00:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-07-05T18:00:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0006</numeroSerie>
+            <marca>Trek</marca>
+            <modelo>Verve+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-07-05T18:00:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="30">
+          <utilizador>
+            <cartaoCidadao>140000088ZS8</cartaoCidadao>
+            <nome>Hugo Almeida</nome>
+            <morada>Alameda do Parque 5, 4000-008</morada>
+            <nif>200000088</nif>
+            <email>hugo.almeida@exemplo.pt</email>
+            <telefone>910000008</telefone>
+            <dataNascimento>1985-06-27</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-11-03T15:00:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-11-03T17:00:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0007</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Talon 4</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-11-03T16:50:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="33">
+          <utilizador>
+            <cartaoCidadao>140000011ZZ1</cartaoCidadao>
+            <nome>Ana Ferreira</nome>
+            <morada>Rua das Flores 12, 4000-001</morada>
+            <nif>200000011</nif>
+            <email>ana.ferreira@exemplo.pt</email>
+            <telefone>910000001</telefone>
+            <dataNascimento>1999-03-14</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-12-02T10:00:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-12-02T12:00:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0008</numeroSerie>
+            <marca>Orbea</marca>
+            <modelo>Urban 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-12-02T11:30:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+      </alugueresTerminados>
+    </estacao>
+    <estacao codigo="BP0202">
+      <nome>Mercado Municipal</nome>
+      <capacidade>8</capacidade>
+      <alugueresAtivos/>
+      <alugueresTerminados>
+        <aluguer numero="12">
+          <utilizador>
+            <cartaoCidadao>140000055ZV5</cartaoCidadao>
+            <nome>Eva Santos</nome>
+            <morada>Rua da Ribeira 27, 4000-005</morada>
+            <nif>200000055</nif>
+            <email>eva.santos@exemplo.pt</email>
+            <telefone>910000005</telefone>
+            <dataNascimento>1992-09-09</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-07-29T08:15:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-07-29T09:15:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0005</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Roam 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-07-29T09:31:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="17">
+          <utilizador>
+            <cartaoCidadao>140000011ZZ1</cartaoCidadao>
+            <nome>Ana Ferreira</nome>
+            <morada>Rua das Flores 12, 4000-001</morada>
+            <nif>200000011</nif>
+            <email>ana.ferreira@exemplo.pt</email>
+            <telefone>910000001</telefone>
+            <dataNascimento>1999-03-14</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-08-17T08:00:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-08-17T11:00:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0002</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Escape E</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-08-17T11:14:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="29">
+          <utilizador>
+            <cartaoCidadao>140000022ZY2</cartaoCidadao>
+            <nome>Bruno Costa</nome>
+            <morada>Avenida da Liberdade 45, 4000-002</morada>
+            <nif>200000022</nif>
+            <email>bruno.costa@exemplo.pt</email>
+            <telefone>910000002</telefone>
+            <dataNascimento>1995-07-02</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-10-28T12:00:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-10-28T13:00:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0009</numeroSerie>
+            <marca>Trek</marca>
+            <modelo>Dual Sport</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2025</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-10-28T13:10:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+      </alugueresTerminados>
+    </estacao>
+  </freguesia>
+  <freguesia nome="Monte">
+    <estacao codigo="BP0301">
+      <nome>Parque do Monte</nome>
+      <capacidade>14</capacidade>
+      <alugueresAtivos>
+        <aluguer numero="105">
+          <utilizador>
+            <cartaoCidadao>140000055ZV5</cartaoCidadao>
+            <nome>Eva Santos</nome>
+            <morada>Rua da Ribeira 27, 4000-005</morada>
+            <nif>200000055</nif>
+            <email>eva.santos@exemplo.pt</email>
+            <telefone>910000005</telefone>
+            <dataNascimento>1992-09-09</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-12-16T09:30:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-12-16T13:30:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0010</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+        </aluguer>
+      </alugueresAtivos>
+      <alugueresTerminados>
+        <aluguer numero="2">
+          <utilizador>
+            <cartaoCidadao>140000088ZS8</cartaoCidadao>
+            <nome>Hugo Almeida</nome>
+            <morada>Alameda do Parque 5, 4000-008</morada>
+            <nif>200000088</nif>
+            <email>hugo.almeida@exemplo.pt</email>
+            <telefone>910000008</telefone>
+            <dataNascimento>1985-06-27</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-06-11T15:00:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-06-11T17:00:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0010</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-06-11T17:14:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="32">
+          <utilizador>
+            <cartaoCidadao>140000033ZX3</cartaoCidadao>
+            <nome>Carla Mendes</nome>
+            <morada>Rua do Monte 8, 4000-003</morada>
+            <nif>200000033</nif>
+            <email>carla.mendes@exemplo.pt</email>
+            <telefone>910000003</telefone>
+            <dataNascimento>2001-11-23</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-11-21T10:30:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-11-21T12:30:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0001</numeroSerie>
+            <marca>Orbea</marca>
+            <modelo>Urban 10</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-11-21T12:00:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+      </alugueresTerminados>
+    </estacao>
+  </freguesia>
+  <freguesia nome="Praia">
+    <estacao codigo="BP0401">
+      <nome>Passeio Marítimo</nome>
+      <capacidade>20</capacidade>
+      <alugueresAtivos>
+        <aluguer numero="106">
+          <utilizador>
+            <cartaoCidadao>140000066ZU6</cartaoCidadao>
+            <nome>Filipe Rocha</nome>
+            <morada>Praça Central 1, 4000-006</morada>
+            <nif>200000066</nif>
+            <email>filipe.rocha@exemplo.pt</email>
+            <telefone>910000006</telefone>
+            <dataNascimento>1979-05-18</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-12-16T11:00:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-12-16T13:00:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0009</numeroSerie>
+            <marca>Trek</marca>
+            <modelo>Dual Sport</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2025</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+        </aluguer>
+      </alugueresAtivos>
+      <alugueresTerminados>
+        <aluguer numero="5">
+          <utilizador>
+            <cartaoCidadao>140000066ZU6</cartaoCidadao>
+            <nome>Filipe Rocha</nome>
+            <morada>Praça Central 1, 4000-006</morada>
+            <nif>200000066</nif>
+            <email>filipe.rocha@exemplo.pt</email>
+            <telefone>910000006</telefone>
+            <dataNascimento>1979-05-18</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-06-28T16:30:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-06-28T20:30:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0002</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Escape E</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-06-28T20:23:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="14">
+          <utilizador>
+            <cartaoCidadao>140000011ZZ1</cartaoCidadao>
+            <nome>Ana Ferreira</nome>
+            <morada>Rua das Flores 12, 4000-001</morada>
+            <nif>200000011</nif>
+            <email>ana.ferreira@exemplo.pt</email>
+            <telefone>910000001</telefone>
+            <dataNascimento>1999-03-14</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-08-12T13:00:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-08-12T16:00:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0005</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Roam 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2021</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-08-12T16:03:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="15">
+          <utilizador>
+            <cartaoCidadao>140000055ZV5</cartaoCidadao>
+            <nome>Eva Santos</nome>
+            <morada>Rua da Ribeira 27, 4000-005</morada>
+            <nif>200000055</nif>
+            <email>eva.santos@exemplo.pt</email>
+            <telefone>910000005</telefone>
+            <dataNascimento>1992-09-09</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-08-15T10:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-08-15T13:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0008</numeroSerie>
+            <marca>Orbea</marca>
+            <modelo>Urban 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-08-15T13:24:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="16">
+          <utilizador>
+            <cartaoCidadao>140000088ZS8</cartaoCidadao>
+            <nome>Hugo Almeida</nome>
+            <morada>Alameda do Parque 5, 4000-008</morada>
+            <nif>200000088</nif>
+            <email>hugo.almeida@exemplo.pt</email>
+            <telefone>910000008</telefone>
+            <dataNascimento>1985-06-27</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-08-16T09:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-08-16T11:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0006</numeroSerie>
+            <marca>Trek</marca>
+            <modelo>Verve+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-08-16T11:29:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="18">
+          <utilizador>
+            <cartaoCidadao>140000044ZW4</cartaoCidadao>
+            <nome>Diogo Pereira</nome>
+            <morada>Travessa da Praia 3, 4000-004</morada>
+            <nif>200000044</nif>
+            <email>diogo.pereira@exemplo.pt</email>
+            <telefone>910000004</telefone>
+            <dataNascimento>1988-01-30</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-08-20T17:30:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-08-20T18:30:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0002</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Escape E</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-08-20T18:47:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="19">
+          <utilizador>
+            <cartaoCidadao>140000066ZU6</cartaoCidadao>
+            <nome>Filipe Rocha</nome>
+            <morada>Praça Central 1, 4000-006</morada>
+            <nif>200000066</nif>
+            <email>filipe.rocha@exemplo.pt</email>
+            <telefone>910000006</telefone>
+            <dataNascimento>1979-05-18</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-08-26T08:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-08-26T10:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0003</numeroSerie>
+            <marca>Trek</marca>
+            <modelo>FX 2</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-08-26T11:04:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="20">
+          <utilizador>
+            <cartaoCidadao>140000033ZX3</cartaoCidadao>
+            <nome>Carla Mendes</nome>
+            <morada>Rua do Monte 8, 4000-003</morada>
+            <nif>200000033</nif>
+            <email>carla.mendes@exemplo.pt</email>
+            <telefone>910000003</telefone>
+            <dataNascimento>2001-11-23</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-08-29T11:15:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-08-29T14:15:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0009</numeroSerie>
+            <marca>Trek</marca>
+            <modelo>Dual Sport</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2025</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-08-29T14:28:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="21">
+          <utilizador>
+            <cartaoCidadao>140000033ZX3</cartaoCidadao>
+            <nome>Carla Mendes</nome>
+            <morada>Rua do Monte 8, 4000-003</morada>
+            <nif>200000033</nif>
+            <email>carla.mendes@exemplo.pt</email>
+            <telefone>910000003</telefone>
+            <dataNascimento>2001-11-23</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-09-03T12:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-09-03T16:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0010</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-09-03T16:44:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="22">
+          <utilizador>
+            <cartaoCidadao>140000044ZW4</cartaoCidadao>
+            <nome>Diogo Pereira</nome>
+            <morada>Travessa da Praia 3, 4000-004</morada>
+            <nif>200000044</nif>
+            <email>diogo.pereira@exemplo.pt</email>
+            <telefone>910000004</telefone>
+            <dataNascimento>1988-01-30</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-09-10T08:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-09-10T09:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0007</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Talon 4</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-09-10T09:24:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="24">
+          <utilizador>
+            <cartaoCidadao>140000088ZS8</cartaoCidadao>
+            <nome>Hugo Almeida</nome>
+            <morada>Alameda do Parque 5, 4000-008</morada>
+            <nif>200000088</nif>
+            <email>hugo.almeida@exemplo.pt</email>
+            <telefone>910000008</telefone>
+            <dataNascimento>1985-06-27</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-09-17T09:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-09-17T12:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0006</numeroSerie>
+            <marca>Trek</marca>
+            <modelo>Verve+ 2</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2023</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-09-17T12:56:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="25">
+          <utilizador>
+            <cartaoCidadao>140000033ZX3</cartaoCidadao>
+            <nome>Carla Mendes</nome>
+            <morada>Rua do Monte 8, 4000-003</morada>
+            <nif>200000033</nif>
+            <email>carla.mendes@exemplo.pt</email>
+            <telefone>910000003</telefone>
+            <dataNascimento>2001-11-23</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-09-23T17:15:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-09-23T21:15:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0003</numeroSerie>
+            <marca>Trek</marca>
+            <modelo>FX 2</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>razoavel</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-09-23T21:17:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="26">
+          <utilizador>
+            <cartaoCidadao>140000088ZS8</cartaoCidadao>
+            <nome>Hugo Almeida</nome>
+            <morada>Alameda do Parque 5, 4000-008</morada>
+            <nif>200000088</nif>
+            <email>hugo.almeida@exemplo.pt</email>
+            <telefone>910000008</telefone>
+            <dataNascimento>1985-06-27</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-09-29T11:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-09-29T12:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0010</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-09-29T12:22:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="34">
+          <utilizador>
+            <cartaoCidadao>140000044ZW4</cartaoCidadao>
+            <nome>Diogo Pereira</nome>
+            <morada>Travessa da Praia 3, 4000-004</morada>
+            <nif>200000044</nif>
+            <email>diogo.pereira@exemplo.pt</email>
+            <telefone>910000004</telefone>
+            <dataNascimento>1988-01-30</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-12-06T16:00:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-12-06T18:00:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0004</numeroSerie>
+            <marca>Orbea</marca>
+            <modelo>Vibe E</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-12-06T17:45:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+      </alugueresTerminados>
+    </estacao>
+    <estacao codigo="BP0402">
+      <nome>Marina</nome>
+      <capacidade>10</capacidade>
+      <alugueresAtivos>
+        <aluguer numero="107">
+          <utilizador>
+            <cartaoCidadao>140000011ZZ1</cartaoCidadao>
+            <nome>Ana Ferreira</nome>
+            <morada>Rua das Flores 12, 4000-001</morada>
+            <nif>200000011</nif>
+            <email>ana.ferreira@exemplo.pt</email>
+            <telefone>910000001</telefone>
+            <dataNascimento>1999-03-14</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-12-16T12:00:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-12-16T14:00:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0008</numeroSerie>
+            <marca>Orbea</marca>
+            <modelo>Urban 20</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+        </aluguer>
+      </alugueresAtivos>
+      <alugueresTerminados>
+        <aluguer numero="1">
+          <utilizador>
+            <cartaoCidadao>140000044ZW4</cartaoCidadao>
+            <nome>Diogo Pereira</nome>
+            <morada>Travessa da Praia 3, 4000-004</morada>
+            <nif>200000044</nif>
+            <email>diogo.pereira@exemplo.pt</email>
+            <telefone>910000004</telefone>
+            <dataNascimento>1988-01-30</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-06-04T17:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-06-04T21:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0010</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Escape 3</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2022</anoFabrico>
+            <estadoConservacao>bom</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-06-04T21:56:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="7">
+          <utilizador>
+            <cartaoCidadao>140000088ZS8</cartaoCidadao>
+            <nome>Hugo Almeida</nome>
+            <morada>Alameda do Parque 5, 4000-008</morada>
+            <nif>200000088</nif>
+            <email>hugo.almeida@exemplo.pt</email>
+            <telefone>910000008</telefone>
+            <dataNascimento>1985-06-27</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-07-15T14:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-07-15T18:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0002</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Escape E</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2024</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-07-15T18:45:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="8">
+          <utilizador>
+            <cartaoCidadao>140000055ZV5</cartaoCidadao>
+            <nome>Eva Santos</nome>
+            <morada>Rua da Ribeira 27, 4000-005</morada>
+            <nif>200000055</nif>
+            <email>eva.santos@exemplo.pt</email>
+            <telefone>910000005</telefone>
+            <dataNascimento>1992-09-09</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-07-19T17:00:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-07-19T20:00:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0007</numeroSerie>
+            <marca>Giant</marca>
+            <modelo>Talon 4</modelo>
+            <tipo>convencional</tipo>
+            <anoFabrico>2020</anoFabrico>
+            <estadoConservacao>mau</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-07-19T20:11:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+        <aluguer numero="11">
+          <utilizador>
+            <cartaoCidadao>140000055ZV5</cartaoCidadao>
+            <nome>Eva Santos</nome>
+            <morada>Rua da Ribeira 27, 4000-005</morada>
+            <nif>200000055</nif>
+            <email>eva.santos@exemplo.pt</email>
+            <telefone>910000005</telefone>
+            <dataNascimento>1992-09-09</dataNascimento>
+          </utilizador>
+          <dataHoraLevantamento>2026-07-27T14:45:00</dataHoraLevantamento>
+          <dataHoraDevolucaoPrevista>2026-07-27T16:45:00</dataHoraDevolucaoPrevista>
+          <bicicleta>
+            <numeroSerie>CP-0009</numeroSerie>
+            <marca>Trek</marca>
+            <modelo>Dual Sport</modelo>
+            <tipo>eletrica</tipo>
+            <anoFabrico>2025</anoFabrico>
+            <estadoConservacao>novo</estadoConservacao>
+          </bicicleta>
+          <dataHoraDevolucaoEfetiva>2026-07-27T16:45:00</dataHoraDevolucaoEfetiva>
+        </aluguer>
+      </alugueresTerminados>
+    </estacao>
+  </freguesia>
+</rede>

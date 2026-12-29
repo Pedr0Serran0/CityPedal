@@ -1,0 +1,21 @@
+# Pedidos HTTP para tirar as capturas (Postman, curl ou o navegador).
+# Servidor HTTP do BaseX: normalmente http://localhost:8080
+# Se pedir autenticação, usa o utilizador admin e a palavra-passe do BaseX.
+
+### Endpoint 1: alugueres ativos por estação (todas)
+GET http://localhost:8080/citypedal/estacoes/alugueres-ativos
+
+### Endpoint 1: alugueres ativos de uma estação
+GET http://localhost:8080/citypedal/estacoes/BP0101/alugueres-ativos
+
+### Estação que não existe (deve dar 404)
+GET http://localhost:8080/citypedal/estacoes/ZZ9999/alugueres-ativos
+
+### Endpoint 2: bicicletas alugadas por freguesia
+GET http://localhost:8080/citypedal/freguesias/bicicletas-alugadas
+
+### Endpoint 3: total de alugueres
+GET http://localhost:8080/citypedal/alugueres/total
+
+### Enriquecimento: alugueres ativos atrasados
+GET http://localhost:8080/citypedal/alugueres-ativos/atrasados?agora=2026-12-16T12:00:00
